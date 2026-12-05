@@ -1,0 +1,26 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+
+# Dependencies & Build
+node_modules
+dist
+dist-ssr
+*.local
+
+# Firebase & Secrets (DO NOT COMMIT)
+.firebase/
+.env
+.env.*
+!.env.example
+*.tsbuildinfo
+github.md
+firebase.md
+*-firebase-adminsdk-*.json
+*service-account*.json
+
+# Editor
+.vscode/*
+!.vscode/extensions.json
+.DS_Store
